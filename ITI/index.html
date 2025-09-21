@@ -1,0 +1,205 @@
+<!-- Prompt for Cursor AI:
+"Generate the boilerplate for an HTML5 document. Include a title '[Your ITI College Name] - Building Skilled Futures'. Link the style.css and script.js files. Also, include the CDN links for the AOS (Animate on Scroll) library in the <head> and before the closing </body> tag." -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>[Your ITI College Name] - Building Skilled Futures</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  </head>
+  <body>
+    <!-- Prompt for Cursor AI:
+    "Create a <header> element. Inside, create a nav with a div for the 'Logo' on the left and a ul with nav links on the right: 'Home', 'Trades', 'Placements', 'About Us', and a 'Contact Us' button with a distinct style." -->
+    <header class="main-header">
+      <nav class="navbar">
+        <a href="index.html" class="logo-container" aria-label="Home">
+          <img src="../logo.jpg" alt="P. N. Sarode ITI Logo" />
+        </a>
+        <ul class="nav-links" id="primary-navigation">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#trades">Our Trades</a></li>
+          <li><a href="#placements">Placements</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+        <a href="#contact" class="btn cta-button">Contact Us</a>
+        <div class="hamburger-menu" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false" role="button" tabindex="0">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+    <main id="home">
+      <!-- Prompt for Cursor AI:
+      "Create a hero section below the header. It should have:
+      A container div.
+      An h1 with the text 'Empowering Hands, Engineering Futures.'
+      A p tag with a short, inspiring mission statement.
+      Two buttons: 'Explore Our Trades' (primary style) and 'Admission Enquiry' (secondary, outline style).
+      Add data-aos=\"fade-up\" to the text elements and data-aos=\"fade-up\" with different data-aos-delay values to the buttons." -->
+
+      <section class="hero" aria-label="Hero">
+        <div class="hero__background">
+          <img src="../.jpg" alt="P.N. Sarode ITI Campus" class="hero__image">
+          <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__container">
+          <h1 data-aos="fade-up">Welcome to P.N. Sarode ITI</h1>
+          <p data-aos="fade-up" data-aos-delay="100">
+            Your future is built here. <span class="typing-text" id="typing-text"></span><span class="typing-cursor">|</span>
+          </p>
+          <div class="hero__actions">
+            <a href="#trades" class="btn btn--primary" data-aos="fade-up" data-aos-delay="200">Explore Our Trades</a>
+            <a href="#admission" class="btn btn--secondary" data-aos="fade-up" data-aos-delay="300">Apply Now</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four-photo strip above Our Trades -->
+      <section class="photo-strip section" aria-label="Highlights">
+        <div class="photo-strip__container" data-aos="fade-up">
+          <figure class="photo-card">
+            <img src="../home.jpg" alt="Campus life" />
+          </figure>
+          <figure class="photo-card">
+            <img src="../cn.jpg" alt="Computer networking" />
+          </figure>
+          <figure class="photo-card">
+            <img src="../another feather.jpg" alt="Workshop practice" />
+          </figure>
+          <figure class="photo-card">
+            <img src="../Precision Robotic Arm.jpg" alt="Advanced lab" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Prompt for Cursor AI:
+      "Create a section for 'Our Trades'.
+      Include a main heading h2.
+      Create a grid container that will hold 'trade cards'.
+      Generate 4 trade cards. Each card should be a div containing an icon (use an SVG or placeholder), an h3 for the trade name (e.g., 'Electrician'), and a short p for a description.
+      Wrap each card in a div with data-aos=\"fade-up\" and a staggering delay data-aos-delay." -->
+
+      <section id="trades" class="trades section" aria-label="Our Trades">
+        <div id="trades-video-scroll">
+          <h2 class="section__title" data-aos="fade-up">Our Core Trades</h2>
+          <div class="trades-sticky-box">
+            <div class="trades-text-column">
+              <div class="trade-text-item">
+                <span class="trade-number">1</span>
+                <h3>Fitter</h3>
+                <p>Learn to assemble, fit, and fabricate structural frameworks and industrial machinery. Master precision assembly techniques and quality control standards.</p>
+              </div>
+              <div class="trade-text-item">
+                <h3>Welder</h3>
+                <p>Master various welding techniques like ARC, MIG, and TIG to join metals in a wide range of applications. Develop expertise in metal fabrication and structural integrity.</p>
+              </div>
+              <div class="trade-text-item">
+                <h3>Electrician</h3>
+                <p>Install, maintain, and repair electrical systems in residential, commercial, and industrial settings. Learn safety standards and modern electrical technologies.</p>
+              </div>
+              <div class="trade-text-item">
+                <h3>Computer Hardware & Networking</h3>
+                <p>Become an expert in assembling PCs, managing networks, and troubleshooting hardware issues. Master the latest computer technologies and network infrastructure.</p>
+              </div>
+            </div>
+            <div class="trades-visual-column">
+              <div class="trade-visual-item">
+                <video controls autoplay muted loop class="trade-video">
+                  <source src="../fatter.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="trade-visual-item">
+                <video controls autoplay muted loop class="trade-video">
+                  <source src="../wel.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="trade-visual-item">
+                <video controls autoplay muted loop class="trade-video">
+                  <source src="../ele.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="trade-visual-item">
+                <video controls autoplay muted loop class="trade-video">
+                  <source src="../vid.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+          </div>
+          <!-- Progress Indicators -->
+          <div class="trades-progress">
+            <div class="progress-dot active" data-trade="0"></div>
+            <div class="progress-dot" data-trade="1"></div>
+            <div class="progress-dot" data-trade="2"></div>
+            <div class="progress-dot" data-trade="3"></div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Floating Action Button -->
+      <button class="trades-fab" id="trades-fab" title="Explore Trades">
+        <span>→</span>
+      </button>
+
+
+
+      <!-- Our Facilities Section -->
+      <section class="facilities section" aria-label="Our Facilities">
+        <div class="facilities__container">
+          <h2 class="section__title" data-aos="fade-up">Learn in a World-Class Environment</h2>
+          
+          <div class="facility-row" data-aos="fade-up" data-aos-delay="100">
+            <div class="facility-image">
+              <img src="../another feather.jpg" alt="Hands-on workshop" class="facility__image">
+            </div>
+            <div class="facility-content">
+              <h3>Hands-On Workshops</h3>
+              <p>Our Fitter and Welder trades are taught in spacious workshops with modern tools and safety equipment.</p>
+            </div>
+          </div>
+
+          <div class="facility-row reverse" data-aos="fade-up" data-aos-delay="200">
+            <div class="facility-content">
+              <h3>Advanced Tech Labs</h3>
+              <p>Our Electrician and Computer labs feature the latest circuit boards, wiring panels, and networking hardware.</p>
+            </div>
+            <div class="facility-image">
+              <img src="../Precision Robotic Arm.jpg" alt="Advanced tech lab" class="facility__image">
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Prompt for Cursor AI:
+      "Create a 'Placement Statistics' section. It should have a grid of 3 items. Each item contains a large number span with a class='counter' and data-target attribute (e.g., data-target='95'), followed by a p tag (e.g., '% Placement Rate')." -->
+      <section id="placements" class="placements section" aria-label="Placement Statistics">
+        <div class="placements__container">
+          <h2 class="section__title" data-aos="fade-up">Placement Statistics</h2>
+          <div class="stats__grid">
+            <div class="stat" data-aos="fade-up" data-aos-delay="0">
+              <span class="counter" data-target="95">0</span>
+              <p>% Placement Rate</p>
+            </div>
+            <div class="stat" data-aos="fade-up" data-aos-delay="100">
+              <span class="counter" data-target="150">0</span>
+              <p>Hiring Partners</p>
+            </div>
+            <div class="stat" data-aos="fade-up" data-aos-delay="200">
+              <span class="counter" data-target="1200">0</span>
+              <p>Certified Graduates</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+
